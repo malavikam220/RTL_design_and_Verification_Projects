@@ -1,9 +1,5 @@
 # Adaptive Fairness Arbitration and Timeout Recovery for an AXI4 Crossbar Interconnect
 
-[![Language](https://shields.io)]()
-[![Protocol](https://shields.io)]()
-[![EDA](https://shields.io)]()
-
 An enhanced **4×4 AMBA AXI4 Crossbar Interconnect** built in synthesizable SystemVerilog on top of the open-source [`dpretet/axi-crossbar`](https://github.com) switching fabric. This design solves bandwidth starvation, high control-plane tail latency, and unresponsive-slave bus lockups while preserving **99.9% aggregate link utilization**.
 
 ---
